@@ -1,0 +1,15 @@
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.AssemblyInfoInputs.cache
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.AssemblyInfo.cs
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.csproj.CoreCompileInputs.cache
+C:\Users\452314624\Documents\AULA DIA 09-26\bin\Debug\net8.0\AULA DIA 09-26.exe
+C:\Users\452314624\Documents\AULA DIA 09-26\bin\Debug\net8.0\AULA DIA 09-26.deps.json
+C:\Users\452314624\Documents\AULA DIA 09-26\bin\Debug\net8.0\AULA DIA 09-26.runtimeconfig.json
+C:\Users\452314624\Documents\AULA DIA 09-26\bin\Debug\net8.0\AULA DIA 09-26.dll
+C:\Users\452314624\Documents\AULA DIA 09-26\bin\Debug\net8.0\AULA DIA 09-26.pdb
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.dll
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\refint\AULA DIA 09-26.dll
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.pdb
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.genruntimeconfig.cache
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\ref\AULA DIA 09-26.dll
+C:\Users\452314624\Documents\AULA DIA 09-26\obj\Debug\net8.0\AULA DIA 09-26.sourcelink.json
